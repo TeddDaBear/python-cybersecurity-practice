@@ -53,6 +53,7 @@ sarah.change_status("Inactive")
 
 # Company name update
 james.company = "TechGuard"
+james.status = "On Leave"
 
 # Transfer salary
 james.transfer_salary(david, 50000)

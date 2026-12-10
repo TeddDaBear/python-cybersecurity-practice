@@ -35,7 +35,3 @@ def risk_assessment(analyst_name, alert_id, *args, **kwargs):
     # Display additional information
     for key, value in kwargs.items():
         print(f"{key}: {value}")
-
-
-risk_assessment("Alice", "ALERT123", 10, 20, 30,
-                severity="High", source="External")
